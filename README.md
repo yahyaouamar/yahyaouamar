@@ -1,5 +1,9 @@
 # Hi, I'm Yahya 👋
 
+A 28 years old full stack software developer, actively
+seeking for a job opportunity on brussels, you can reach me via my LinkedIn : https://www.linkedin.com/in/yahya-ouamar
+can't wait to collaborate !
+
 ## 💻 Languages & Tools
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
