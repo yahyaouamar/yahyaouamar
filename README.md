@@ -11,6 +11,8 @@ Open to **remote** and hybrid opportunities
 > Note: Most of my earlier school and internship projects were lost after a phone failure.  
 > I'm currently rebuilding demos and happy to discuss them in detail.
 
+The remainings of my portfolio : https://yahyaouamarportfolio.neocities.org
+
 ### Tech Stack
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
