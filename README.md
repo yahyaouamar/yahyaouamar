@@ -50,7 +50,9 @@ Looking forward to collaborating!
         <img src="https://github-readme-stats.vercel.app/api?username=yahyaouamar&hide_border=true&count_private=true&title_color=FFFFFF&icon_color=FFFFFF&show_icons=true&theme=dracula">
         <img src="https://github-readme-stats-three-dun.vercel.app/api/top-langs/?username=ouamy&theme=dracula&hide_border=true&layout=compact&title_color=FFFFFF">
     </p>
-    ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+</h1>
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
@@ -64,4 +66,3 @@ Looking forward to collaborating!
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
-</h1>
