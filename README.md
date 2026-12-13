@@ -1,6 +1,6 @@
 # Hi, I'm Yahya 👋
 
-Junior Full-Stack Software Developer
+**Junior Full-Stack Software Developer**
 
 Open to **remote** and hybrid opportunities
 
