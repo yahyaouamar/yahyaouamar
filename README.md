@@ -2,6 +2,12 @@
 **Junior Full-Stack Software Developer** based in Brussels  
 Open to **remote** and hybrid opportunities
 
+<h1 align="center">
+    <p>
+        Junior Full-Stack Software Developer
+    </p>
+</h1>
+
 ### About me
 - 5 years of Software Development studies at **ESI (HE2B)**
 - 3-month internship at the **Federal Pensions Service (FPD/SFP)**  
@@ -42,13 +48,7 @@ Looking forward to collaborating!
 
 <h1 align="center">
     <p>
-        <img src="https://readme-typing-svg.herokuapp.com/?color=FFFFFF&center=true&lines=Freelancer+|+Ethical+Hacker">
-    </p>
-</h1>
-
-<h1 align="center">
-    <p>
-        <img src="https://github-readme-stats.vercel.app/api?username=ouamy&hide_border=true&count_private=true&title_color=FFFFFF&icon_color=FFFFFF&show_icons=true&theme=dracula">
+        <img src="https://github-readme-stats.vercel.app/api?username=yahyaouamar&hide_border=true&count_private=true&title_color=FFFFFF&icon_color=FFFFFF&show_icons=true&theme=dracula">
         <img src="https://github-readme-stats-three-dun.vercel.app/api/top-langs/?username=ouamy&theme=dracula&hide_border=true&layout=compact&title_color=FFFFFF">
     </p>
 </h1>
