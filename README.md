@@ -1,9 +1,6 @@
 # Hi, I'm Yahya 👋
-<h1 align="center">
-    <p>
-        Junior Full-Stack Software Developer
-    </p>
-</h1>
+
+Junior Full-Stack Software Developer
 
 Open to **remote** and hybrid opportunities
 
