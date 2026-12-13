@@ -33,8 +33,6 @@ Looking forward to collaborating!
 <h1 align="center">
     <p>
         <img src="https://github-readme-stats.vercel.app/api?username=yahyaouamar&hide_border=true&count_private=true&title_color=FFFFFF&icon_color=FFFFFF&show_icons=true&theme=dracula">
-        <img src="https://github-readme-stats-three-dun.vercel.app/api/top-langs/?username=ouamy&theme=dracula&hide_border=true&layout=compact&title_color=FFFFFF">
-    </p>
 </h1>
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
